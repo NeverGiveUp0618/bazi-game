@@ -1,4 +1,4 @@
-const CACHE = 'bazi-v66-no-entry-gate';
+const CACHE = 'bazi-v67-foldable-scale';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './bio/meta.js'];
 
 self.addEventListener('install', e => {
